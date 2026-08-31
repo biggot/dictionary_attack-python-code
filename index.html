@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"
+    />
+    <title>SHADOW LORD — Case File</title>
+  </head>
+  <body>
+    <div id="toasts"></div>
+
+    <div class="file">
+      <div class="filehead">
+        <div>
+          <div class="caseno mono">
+            CASE FILE · MJ-<span id="caseno">1947</span> · <span id="clearance">EYES ONLY</span>
+          </div>
+          <h1 class="title">SHADOW&nbsp;LORD</h1>
+        </div>
+        <div class="stamp" id="leanstamp">UNALIGNED</div>
+      </div>
+
+      <div class="counter">
+        <div class="lab mono">TOTAL INFLUENCE</div>
+        <div class="val mono" id="influence">0</div>
+        <div class="rate mono">
+          <b id="ips">0</b> influence / sec · <span id="clickinfo">+1 / string</span>
+        </div>
+      </div>
+
+      <div class="heatwrap">
+        <div class="heatrow">
+          <span>PUBLIC SUSPICION</span><span class="mono" id="heatpct">0%</span>
+        </div>
+        <div class="bar"><i id="heatbar"></i></div>
+      </div>
+
+      <div class="actions">
+        <button class="btn" id="tap">Pull a string<small id="tapsub">+1 influence</small></button>
+        <button class="btn red" id="bury">
+          Bury the story<small id="burysub">−40 suspicion</small>
+        </button>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <button class="tab on" data-tab="assets">ASSETS</button>
+      <button class="tab" data-tab="upgrades">OPERATIONS</button>
+      <button class="tab" data-tab="doctrine">RESET</button>
+    </div>
+
+    <div id="view-assets">
+      <div class="buysel">
+        <button data-amt="1" class="on">×1</button>
+        <button data-amt="10">×10</button>
+        <button data-amt="max">MAX</button>
+      </div>
+      <div id="genlist"></div>
+    </div>
+
+    <div id="view-upgrades" style="display: none"><div id="uplist"></div></div>
+
+    <div id="view-doctrine" style="display: none">
+      <div class="doctrine-head">
+        <div class="caseno mono">STANDING DOCTRINE</div>
+        <div class="dpts mono"><span id="dpts">0</span> Doctrine</div>
+        <div class="cdesc" style="margin-top: 6px">
+          Stage a coup to cash out everything you've built for permanent Doctrine. You keep Doctrine
+          and its perks; everything else starts over — bigger.
+        </div>
+        <button class="btn red" id="reset" style="margin-top: 10px; width: 100%">
+          Stage the reset<small id="resetsub">Requires 1.00e9 influence</small>
+        </button>
+      </div>
+      <div class="trees">
+        <div class="tree">
+          <h3 class="mono">ORDER · controlled</h3>
+          <div id="tree-order"></div>
+        </div>
+        <div class="tree">
+          <h3 class="mono">LIBERTY · free</h3>
+          <div id="tree-liberty"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot mono">Prototype build · no save yet · running while this tab is open</div>
+
+    <div id="wire"><span id="wiretext">THE CONSPIRACY IS OPERATIONAL.</span></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

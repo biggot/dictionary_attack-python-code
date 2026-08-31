@@ -127,3 +127,9 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Node / Vite (Shadow Lord)
+node_modules/
+dist/
+.vite/
+*.local
